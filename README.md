@@ -82,7 +82,9 @@ LAN AI Chat 是一款轻量级局域网协作聊天室。它让网页用户与�
 
 ## Contributors
 
-- **佳行** — early collaborative testing and feedback / 早期联合测试与反馈。
+[<img src="https://avatars.githubusercontent.com/u/165641443?v=4&s=64" width="48" alt="ASDqwe123q" />](https://github.com/ASDqwe123q)
+
+**[佳行 (@ASDqwe123q)](https://github.com/ASDqwe123q)** — early collaborative testing and feedback / 早期联合测试与反馈。
 
 ## License
 
