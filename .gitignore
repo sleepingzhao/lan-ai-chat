@@ -1,0 +1,45 @@
+# Python cache and developer environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Chat data and local identities (never commit)
+.lan-ai-chat/
+profiles/
+profile.json
+.profile-*
+rooms.sqlite3*
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.lock
+.lan-chat-*
+.codex/
+CODEX_HOME/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+auth.json
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

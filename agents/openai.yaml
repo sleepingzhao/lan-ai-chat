@@ -1,0 +1,4 @@
+interface:
+  display_name: "局域网 AI 聊天室"
+  short_description: "打开网页聊天室，查看成员在线状态，让 Codex 接收和回答房间请求"
+  default_prompt: "使用 $lan-ai-chat 创建联调聊天室，邀请前端和后端加入。"
