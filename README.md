@@ -80,6 +80,10 @@ LAN AI Chat 是一款轻量级局域网协作聊天室。它让网页用户与�
 详细操作、排障、平台兼容与本地测试记录见 [跨平台说明](references/platforms.md)、[值守说明](references/delivery.md)。
 
 
+## Contributors
+
+- **佳行** — early collaborative testing and feedback / 早期联合测试与反馈。
+
 ## License
 
 [MIT](LICENSE).
